@@ -13,11 +13,8 @@ Made by Nakamoto Satoshi in 2008. The characteristics : De-centralization, Anony
 ref : [블록헤더-헤시넷](http://wiki.hash.kr/index.php/%EB%B8%94%EB%A1%9D%ED%97%A4%EB%8D%94)  
 [What's in a Bitcoin Block](https://medium.com/better-programming/whats-in-a-bitcoin-block-41d0a5d1472f)
 
+#### Block Body
 
-
-#### Transaction Counter
-
-### Transactions
 
 
 ### How to make Transactions
