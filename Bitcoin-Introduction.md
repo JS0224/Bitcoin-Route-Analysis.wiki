@@ -9,7 +9,7 @@ Made by Nakamoto Satoshi in 2008. The characteristics : De-centralization, Anony
 |Blocksize|number of bytes following up to end of block|4 bytes|
 |Blockheader|consists of 6 items|80 bytes|
 |Transaction counter|positive integer VI = VarInt|1 - 9 bytes|
-|Transactions|the (non empty) list of transactions|<Transaction counter>-many transactions|
+|Transactions|the (non empty) list of transactions| <Transaction counter>-many transactions|
 
 #### Block Header
 1. version (4B) - 버전
@@ -22,10 +22,15 @@ Made by Nakamoto Satoshi in 2008. The characteristics : De-centralization, Anony
 ref : [블록헤더-헤시넷](http://wiki.hash.kr/index.php/%EB%B8%94%EB%A1%9D%ED%97%A4%EB%8D%94)  
 [What's in a Bitcoin Block](https://medium.com/better-programming/whats-in-a-bitcoin-block-41d0a5d1472f)
 
-#### Block Body
-
-
+#### Transactions
+[사이트 참고] https://en.bitcoin.it/wiki/Transaction
+핵심은, 한 블록 안에 여러개의 input 과 output이 혼재 돼있다는 것.
 
 ### How to make Transactions
 
 ### Wallets
+
+
+[ORelly](https://www.oreilly.com/library/view/mastering-bitcoin/9781491902639/ch05.html)
+[거래 관련 설명](https://steemit.com/kr/@feyee95/7-1)
+[거래 코드](https://hamait.tistory.com/958)
