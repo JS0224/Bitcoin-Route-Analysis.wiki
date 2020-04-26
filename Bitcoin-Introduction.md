@@ -2,7 +2,7 @@
 Made by Nakamoto Satoshi in 2008. The characteristics : De-centralization, Anonymous, Transparency.
 
 ### Information in Blocks
-Block structure
+[Block structure](https://en.bitcoin.it/wiki/Block)
 |Field|Description|Size|
 |------|------------------------------------|---|
 |Magic no|value always 0xD9B4BEF9|4 bytes|
