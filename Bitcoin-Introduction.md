@@ -23,7 +23,7 @@ ref : [블록헤더-헤시넷](http://wiki.hash.kr/index.php/%EB%B8%94%EB%A1%9D%
 [What's in a Bitcoin Block](https://medium.com/better-programming/whats-in-a-bitcoin-block-41d0a5d1472f)
 
 #### Transactions
-[사이트 참고] https://en.bitcoin.it/wiki/Transaction
+[사이트 참고] https://en.bitcoin.it/wiki/Transaction  
 핵심은, 한 블록 안에 여러개의 input 과 output이 혼재 돼있다는 것.
 
 ### How to make Transactions
@@ -31,6 +31,6 @@ ref : [블록헤더-헤시넷](http://wiki.hash.kr/index.php/%EB%B8%94%EB%A1%9D%
 ### Wallets
 
 
-[ORelly](https://www.oreilly.com/library/view/mastering-bitcoin/9781491902639/ch05.html)
-[거래 관련 설명](https://steemit.com/kr/@feyee95/7-1)
-[거래 코드](https://hamait.tistory.com/958)
+[[ORelly]](https://www.oreilly.com/library/view/mastering-bitcoin/9781491902639/ch05.html)  
+[[거래 관련 설명]](https://steemit.com/kr/@feyee95/7-1)  
+[[거래 코드]](https://hamait.tistory.com/958)  
