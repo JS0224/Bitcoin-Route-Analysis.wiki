@@ -2,6 +2,15 @@
 Made by Nakamoto Satoshi in 2008. The characteristics : De-centralization, Anonymous, Transparency.
 
 ### Information in Blocks
+Block structure
+|Field|Description|Size|
+|------|------------------------------------|---|
+|Magic no|value always 0xD9B4BEF9|4 bytes|
+|Blocksize|number of bytes following up to end of block|4 bytes|
+|Blockheader|consists of 6 items|80 bytes|
+|Transaction counter|positive integer VI = VarInt|1 - 9 bytes|
+|Transactions|the (non empty) list of transactions|<Transaction counter>-many transactions|
+
 #### Block Header
 1. version (4B) - 버전
 2. previous block hash (32B) - 기존 블록 정보(해시)
