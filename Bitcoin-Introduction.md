@@ -28,8 +28,14 @@ ref :
 핵심은, 한 블록 안에 여러개의 input 과 output이 혼재 돼있다는 것.
 
 
-### Wallets  
-bitcoin 주소는 공개키의 hashed version [[참고]](https://organicmedialab.com/2014/02/20/bitcoin-addresses-transactions-and-wallets/
+### Wallets vs Address
+* private key -> public key -> bitcoin adress (역 방향은 불가능하다)
+
+* Wallet - address의 집합. 
+
+* Address는 bitcoin wallet app을 통해서 매번 새로 생성 가능하다. 그리고 매번 새로 생성하는 걸 권장하는데, 이는 추적을 피하기 위함(https://thenextweb.com/hardfork/2018/11/05/bitcoin-address-explained/)
+
+* 비유를 하자면, address는 private key 이고 wallet 은 열쇄 꾸러미 [[사이트]](https://hackernoon.com/crypto-wallet-vs-address-54f7fb980bd3)
 
 
 [[ORelly]](https://www.oreilly.com/library/view/mastering-bitcoin/9781491902639/ch05.html)  
