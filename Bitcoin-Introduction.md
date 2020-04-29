@@ -28,7 +28,8 @@ ref :
 핵심은, 한 블록 안에 여러개의 input 과 output이 혼재 돼있다는 것.
 
 
-### Wallets
+### Wallets  
+bitcoin 주소는 공개키의 hashed version [[참고]](https://organicmedialab.com/2014/02/20/bitcoin-addresses-transactions-and-wallets/
 
 
 [[ORelly]](https://www.oreilly.com/library/view/mastering-bitcoin/9781491902639/ch05.html)  
