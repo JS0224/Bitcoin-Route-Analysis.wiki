@@ -1,0 +1,31 @@
+### DB 종류
+RDB / NoSQL이 있다.
+SQL은 Structured Query Language라고 한다.  
+1. DB와 DBMS의 차이점 [[참고 사이트]](https://khanrc.tistory.com/entry/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9D%98-%EB%B6%84%EB%A5%98%EC%99%80-%EC%A2%85%EB%A5%98)
+2. RDB 와 noSQL의 장단점 [[참고 사이트]](https://ourcstory.tistory.com/30)
+3. 결론! -> RDB
+
+### Structure 설계
+**각 Table 이름과 들어갈 데이터**
+<Block> 
+1. 해시
+2. 이전블록 해시
+3. 시간
+4. 높이
+5. 트랜스엑션 데이터 : 리스트 ---> 이 부분이 DB로 빠지는 것
+
+<Transaction>
+1. 해시  
+2. tx_index?  
+3. input ( hash, value, tx_index, n/ script)  
+4. output (value, hash, script) * n개 만큼 ** hash/script/tx_index 차이 알기  
+5. 어떤블록에 있는지 알면 좋을텐데 ** (어떻게 알 수 있는지 고민하기)
+
+<Address>
+1. hash160  
+2. address  
+3. n_tx  
+4. total received  
+5. total sent  
+6. final balance  
+7. array of transaction  
