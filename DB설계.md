@@ -16,10 +16,11 @@ SQL은 Structured Query Language라고 한다.
   
 < Transaction >
 1. 해시  
-2. tx_index?  
-3. input ( hash, value, tx_index, n/ script)  
-4. output (value, hash, script) * n개 만큼 ** (hash/script/tx_index 차이 알기)  
-5. 어떤블록에 있는지 알면 좋을텐데 ** (어떻게 알 수 있는지 고민하기)
+2. tx_index(block 안에 없는 데이터)  
+3. input (hash, value, n)  
+4. output (value, hash) * n개 만큼   
+5. block 
+6. 수수료 있으면 좋음(총입력 - 총 출력(sum))
 
 < Address >
 1. hash160  
