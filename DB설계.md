@@ -7,6 +7,10 @@ SQL은 Structured Query Language라고 한다.
 4. 마리아 db 설치 방법 [[사이트]](https://freestrokes.tistory.com/90)
 
 ### Structure 설계
+< 도움되는 정보 >
+1. datatype [[사이트]](https://ra2kstar.tistory.com/82)
+2. maria DB 명령어 모음[[사이트]](https://velog.io/@kjh1551/Maria-DB-%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%AA%A8%EC%9D%8C)
+
 **각 Table 이름과 들어갈 데이터**  
 < Block > 
 1. 해시
