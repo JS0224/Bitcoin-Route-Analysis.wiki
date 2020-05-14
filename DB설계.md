@@ -35,3 +35,5 @@ SQL은 Structured Query Language라고 한다.
 5. total sent  
 6. final balance  
 7. array of transaction  
+8. 등장한 block
+9. 전체데이터
