@@ -13,11 +13,13 @@ SQL은 Structured Query Language라고 한다.
 
 **각 Table 이름과 들어갈 데이터**  
 < Block > 
-1. 해시
-2. 이전블록 해시
-3. 시간
-4. 높이
-5. 트랜스엑션 데이터 : 리스트 ---> 이 부분이 DB로 빠지는 것  
+|Field|Data Type|Explanation|
+|------|---|---|
+| id | INT primary key | 높이이자 id |
+| hash | varchar 64 | block hash |
+| time | int | 시간 |
+| tx_n | int | transaction 갯수 |
+|others | json | 나머지 데이터 전부 | 
   
 < Transaction >
 1. 해시  
