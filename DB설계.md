@@ -20,6 +20,14 @@ SQL은 Structured Query Language라고 한다.
 | time | int | 시간 |
 | tx_n | int | transaction 갯수 |
 |others | json | 나머지 데이터 전부 | 
+CREATE TABLE Blocks(
+	id INT PRIMARY KEY,
+	hash varchar(64),
+	time INT,
+	tx_n INT,
+	others json
+);
+
   
 < Transaction >
 1. 해시  
