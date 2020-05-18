@@ -35,11 +35,12 @@ CREATE TABLE Blocks(
 |Field|Data Type|Explanation|
 |------|---|---|
 | transaction_hash | varchar  64 | transaction hash |
+| time | int | time of block where transaction is in |
+| block_height | int | height of block where transaction is in |
+| idx_in_block | int | index of transaction in certain block |
 | input | int | sum of whole input balance |
 | output | int | sum of whole output balance |
 | fee | int | 수수료 |
-| block_height | int | height of block where transaction is in |
-| idx_in_block | int | index of transaction in certain block |
 | input_addr | list(?) | list of input addr |
 | output_addr | list(?) | list of output addr |
 
@@ -50,4 +51,5 @@ CREATE TABLE Blocks(
 | addr | varchar | address | 
 | transactions | list | 등장한 transaction의 배열|
 | block | list | 등장한 block의 배열|
-| balance | int | 현재 balance(위의 transaction, block history를 뒤져서 계산해야함)
+| sent_balance | int | 여기서 보낸 balance의 합(위의 transaction, block history를 뒤져서 계산해야함)
+| received_balance | int | 이 주소로 받은 balance의 합(위의 transaction, block history를 뒤져서 계산해야함)
