@@ -20,6 +20,8 @@ SQL은 Structured Query Language라고 한다.
 | time | int | 시간 |
 | tx_n | int | transaction 갯수 |
 |others | json | 나머지 데이터 전부 | 
+
+< 명령어 >
 CREATE TABLE Blocks(
 	id INT PRIMARY KEY,
 	hash varchar(64),
@@ -30,20 +32,22 @@ CREATE TABLE Blocks(
 
   
 < Transaction >
-1. 해시  
-2. tx_index(block 안에 없는 데이터)  
-3. input (hash, value, n)  
-4. output (value, hash) * n개 만큼   
-5. block 
-6. 수수료 있으면 좋음(총입력 - 총 출력(sum))
+|Field|Data Type|Explanation|
+|------|---|---|
+| transaction_hash | varchar  64 | transaction hash |
+| input | int | sum of whole input balance |
+| output | int | sum of whole output balance |
+| fee | int | 수수료 |
+| block_height | int | height of block where transaction is in |
+| idx_in_block | int | index of transaction in certain block |
+| input_addr | list(?) | list of input addr |
+| output_addr | list(?) | list of output addr |
+
 
 < Address >
-1. hash160  
-2. address  
-3. n_tx  
-4. total received  
-5. total sent  
-6. final balance  
-7. array of transaction  
-8. 등장한 block
-9. 전체데이터
+|Field|Data Type|Explanation|
+|------|---|---|
+| addr | varchar | address | 
+| transactions | list | 등장한 transaction의 배열|
+| block | list | 등장한 block의 배열|
+| balance | int | 현재 balance(위의 transaction, block history를 뒤져서 계산해야함)
