@@ -18,15 +18,15 @@ SQL은 Structured Query Language라고 한다.
 | id | INT primary key | 높이이자 id |
 | hash | varchar 64 | block hash |
 | time | int | 시간 |
-| tx_n | int | transaction 갯수 |
+| n_tx | int | transaction 갯수 |
 |others | json | 나머지 데이터 전부 | 
 
 < 명령어 >
 CREATE TABLE Blocks(
-	id INT PRIMARY KEY,
+        id INT PRIMARY KEY,
 	hash varchar(64),
 	time INT,
-	tx_n INT,
+	n_tx INT,
 	others json
 );
 
@@ -44,6 +44,17 @@ CREATE TABLE Blocks(
 | input_addr | list(?) | list of input addr |
 | output_addr | list(?) | list of output addr |
 
+CREATE TABLE Transactions(
+	transaction_hash varchar(64)
+	time int,
+	block_height int,
+	idx_in_block int,
+	input_balance int, 
+	output_balance int, 
+	fee int,
+	input_addr list(?), 
+	output_addr  list(?)
+);
 
 < Address >
 |Field|Data Type|Explanation|
