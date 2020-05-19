@@ -38,29 +38,35 @@ CREATE TABLE Blocks(
 | time | int | time of block where transaction is in |
 | block_height | int | height of block where transaction is in |
 | idx_in_block | int | index of transaction in certain block |
-| input | int | sum of whole input balance |
-| output | int | sum of whole output balance |
+| input | BIGINT | sum of whole input balance |
+| output | BIGINT | sum of whole output balance |
 | fee | int | 수수료 |
-| input_addr | list(?) | list of input addr |
-| output_addr | list(?) | list of output addr |
+| others | json | 다른 데이터(input, out 데이터를 보유하기 위함이 큼)
 
 CREATE TABLE Transactions(
-	transaction_hash varchar(64)
+	transaction_hash varchar(64),
 	time int,
 	block_height int,
 	idx_in_block int,
-	input_balance int, 
-	output_balance int, 
+	input_balance BIGINT, 
+	output_balance BIGINT, 
 	fee int,
-	input_addr list(?), 
-	output_addr  list(?)
+	others json
 );
 
 < Address >
 |Field|Data Type|Explanation|
 |------|---|---|
-| addr | varchar | address | 
-| transactions | list | 등장한 transaction의 배열|
-| block | list | 등장한 block의 배열|
-| sent_balance | int | 여기서 보낸 balance의 합(위의 transaction, block history를 뒤져서 계산해야함)
-| received_balance | int | 이 주소로 받은 balance의 합(위의 transaction, block history를 뒤져서 계산해야함)
+| addr | varchar 32| address | 
+| transaction | varchar 64 | transaction의 배열|
+| block | int | transaction 이 등장한 블록|
+| balance | BIGINT | 이 addr이 받거나 보낸 금액 | 
+| is_input | Boolean | input으로 쓰였는지, out인지 : input이면 true, 아니면 false| 
+
+CREATE TABLE Addresses(
+	addr varchar(32),
+	transaction_hash varchar(64),
+	block_height int,
+	balance BIGINT,
+	is_input Boolean
+); 
