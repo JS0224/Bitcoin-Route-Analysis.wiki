@@ -57,14 +57,14 @@ CREATE TABLE Transactions(
 < Address >
 |Field|Data Type|Explanation|
 |------|---|---|
-| addr | varchar 32| address | 
+| addr | varchar 64| address | 
 | transaction | varchar 64 | transaction의 배열|
 | block | int | transaction 이 등장한 블록|
 | balance | BIGINT | 이 addr이 받거나 보낸 금액 | 
 | is_input | Boolean | input으로 쓰였는지, out인지 : input이면 true, 아니면 false| 
 
 CREATE TABLE Addresses(
-	addr varchar(32),
+	addr varchar(64),
 	transaction_hash varchar(64),
 	block_height int,
 	balance BIGINT,
