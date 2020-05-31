@@ -33,3 +33,6 @@
 2. diff = max_id - count(76)이다.    
 3. 여기서 diff+=1(77)을 한다. 그리고  delBlock(start + diff = 50177)     
 4. 그러면 block의 구간은 (start = 50100, start + diff = 50177)이 된다.     
+
+#### 우분투에서 자동으로 프로그램 실행
+매번 정기적으로 프로그램을 실행해야 하는 경우, 우분투 crontab을 수정하면 작업을 할 수 있다. [[사이트]](https://lunightstory.tistory.com/8), [[사이트2 - 매 5분마다]](https://askubuntu.com/questions/800140/cron-script-to-run-every-5-minutes)
