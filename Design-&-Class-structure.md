@@ -7,4 +7,4 @@
 
 ***
 ### Class structure
-![Class structure](https://user-images.githubusercontent.com/58769555/83324598-44725780-a2a1-11ea-8d0b-f506c91e7bc0.png)
+![Class structure](https://user-images.githubusercontent.com/58769555/83598205-18f2b400-a5a4-11ea-9b2a-497e14a33a15.png)
