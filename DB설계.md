@@ -40,7 +40,7 @@ CREATE TABLE Blocks(
 | idx_in_block | int | index of transaction in certain block |
 | input | BIGINT | sum of whole input balance |
 | output | BIGINT | sum of whole output balance |
-| fee | int | 수수료 |
+| fee | BIGINT | 수수료 |
 | others | json | 다른 데이터(input, out 데이터를 보유하기 위함이 큼)
 
 CREATE TABLE Transactions(
@@ -50,7 +50,7 @@ CREATE TABLE Transactions(
 	idx_in_block int,
 	input_balance BIGINT, 
 	output_balance BIGINT, 
-	fee int,
+	fee BIGINT,
 	others json
 );
 
