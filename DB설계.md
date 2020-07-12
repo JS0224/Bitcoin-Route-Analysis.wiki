@@ -70,3 +70,9 @@ CREATE TABLE Addresses(
 	balance BIGINT,
 	is_input Boolean
 ); 
+
+### 인덱싱
+CREATE INDEX IDX_BLOCK_ICR ON Addresses (block_height);  
+CREATE INDEX IDX_BLOCK_ICR ON Transactions (block_height);  
+CREATE INDEX IDX_BLOCK_ICR ON Blocks (id);  
+[[관련 사이트]](https://jojoldu.tistory.com/243)  
